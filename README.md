@@ -57,6 +57,10 @@ Utiliza el Mixer incluido  para  potenciar las sesiones creativas y enviar audio
 
 <img width="1686" height="1020" alt="image" src="https://github.com/user-attachments/assets/d7c2890d-2f8c-4358-b70a-3e6a385eb3c5" />
 
+Selecciona las aplicaciones  o/u  dispositivos de entrada como un microfono o una guitarra para juntarlos en la mezcla maestro  y remitir el sonido a donde quieras!
+
+<img width="836" height="774" alt="image" src="https://github.com/user-attachments/assets/367f4862-d196-4102-b4d5-b3dbdd3ee0d0" />
+
 
 
 
