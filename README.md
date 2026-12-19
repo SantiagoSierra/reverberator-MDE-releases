@@ -53,6 +53,11 @@ Variedad de efectos distintivos con diferentes intensidades.
 
 <img width="986" height="762" alt="image" src="https://github.com/user-attachments/assets/c8b7dd49-a310-4ee5-ab41-99cf5ac263e9" />
 
+Utiliza el Mixer incluido  para  potenciar las sesiones creativas y enviar audio en tiempo REAl a Reverberator  o   aplicación receptora de tu preferencia como un OBS,  Clipchamp,  Discord  entre otras.  También puedes compartir  el audio a los dispositivos conectados a tu RED wifi si así lo quisieras.  El uso del Mixer es netamente opcional.
+
+<img width="1686" height="1020" alt="image" src="https://github.com/user-attachments/assets/d7c2890d-2f8c-4358-b70a-3e6a385eb3c5" />
+
+
 
 
 
